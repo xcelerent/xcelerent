@@ -20,7 +20,7 @@ See it in practice: [Worked example: branded outputs from public data](https://x
 
 #### Credentials
 
-Microsoft-certified data engineer · MarkLogic Certified Administrator & Developer — [details](https://xcelerent.com/about/#credentials-and-tools)
+MarkLogic Certified Administrator & Developer — [details](https://xcelerent.com/about/#credentials-and-tools)
 
 #### Talk to me
 
